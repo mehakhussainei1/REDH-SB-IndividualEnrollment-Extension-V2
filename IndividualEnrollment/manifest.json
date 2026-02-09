@@ -1,0 +1,141 @@
+{
+	"name": "IndividualEnrollment",
+	"fantasyName": "Individual Enrollment",
+	"vendor": "ei1",
+	"type": "extension",
+	"target": "SCA,SCS,SCIS",
+	"target_version": {
+		"SCA": ">=20.2.0",
+		"SCS": ">=20.2.0",
+		"SCIS": "23.2.1"
+	},
+	"version": "1.0.0",
+	"description": "Custom Suitecommerce Advanced extension to define the enrollment process for individual customers of Redirect Health",
+	"assets": {
+		"img": {
+			"files": []
+		},
+		"fonts": {
+			"files": []
+		}
+	},
+	"templates": {
+		"application": {
+			"shopping": {
+				"files": [
+					"Modules/Main/Templates/AddDependent_form.tpl",
+					"Modules/Main/Templates/AddDependent_form_edit.tpl",
+					"Modules/Main/Templates/AddMember_view.tpl",
+					"Modules/PlanOptions/Templates/PlanOptions.tpl",
+					"Modules/ReviewPlan/Templates/ReviewPlan.tpl",
+					"Modules/ReviewPlan/Templates/ItemDetails.tpl",
+					"Modules/Main/Templates/CheckoutSignature_view.tpl",
+					"Modules/Main/Templates/member_enrollment_dependents_list.tpl",
+					"Modules/MemberEnrolled/Templates/MemberEnrolled.tpl"
+				]
+			},
+			"checkout": {
+				"files": [
+					"Modules/Main/Templates/AddDependent_form.tpl",
+					"Modules/Main/Templates/AddDependent_form_edit.tpl",
+					"Modules/Main/Templates/AddMember_view.tpl",
+					"Modules/PlanOptions/Templates/PlanOptions.tpl",
+					"Modules/ReviewPlan/Templates/ReviewPlan.tpl",
+					"Modules/ReviewPlan/Templates/ItemDetails.tpl",
+					"Modules/Main/Templates/CheckoutSignature_view.tpl",
+					"Modules/Main/Templates/member_enrollment_dependents_list.tpl",
+					"Modules/MemberEnrolled/Templates/MemberEnrolled.tpl"
+				]
+			}
+		}
+	},
+	"sass": {
+		"entry_points": {
+			"shopping": "Modules/Main/Sass/member_enrollment_main.scss",
+			"checkout": "Modules/Main/Sass/member_enrollment_main.scss"
+		},
+		"files": [
+			"Modules/Main/Sass/member_enrollment_main.scss",
+			"Modules/Main/Sass/member_enrollment_dependents_list.scss"
+		]
+	},
+	"javascript": {
+		"entry_points": {
+			"shopping": "Modules/Main/JavaScript/MemberEnrollment.ei1.Main.js",
+			"checkout": "Modules/Main/JavaScript/MemberEnrollment.ei1.Main.js"
+		},
+		"application": {
+			"shopping": {
+				"files": [
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Main.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Main.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.AddDependent.Form.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.AddDependent.Edit.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.AddDependent.Model.js",
+					"Modules/PlanOptions/JavaScript/MemberEnrollment.ei1.PlanOptions.Model.js",
+					"Modules/PlanOptions/JavaScript/MemberEnrollment.ei1.PlanOptions.View.js",
+					"Modules/PlanOptions/JavaScript/MemberEnrollment.ei1.PlanOptions.Main.js",
+					"Modules/ReviewPlan/JavaScript/MemberEnrollment.ei1.ReviewPlan.View.js",
+					"Modules/ReviewPlan/JavaScript/MemberEnrollment.ei1.ReviewPlan.Model.js",
+					"Modules/ReviewPlan/JavaScript/MemberEnrollment.ei1.ReviewPlan.Main.js",
+					"Modules/ReviewPlan/JavaScript/MemberEnrollment.ei1.ItemDetails.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.CheckoutSignature.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.SaveSignature.Model.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Dependents.List.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Dependents.List.Model.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Main.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Main.Model.js",
+					"Modules/MemberEnrolled/Javascript/MemberEnrollment.ei1.MemberEnrolled.Main.js",
+					"Modules/MemberEnrolled/Javascript/MemberEnrollment.ei1.MemberEnrolled.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.LoginPage.Model.js"
+				]
+			},
+			"checkout": {
+				"files": [
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Main.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Main.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.AddDependent.Form.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.AddDependent.Edit.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.AddDependent.Model.js",
+					"Modules/PlanOptions/JavaScript/MemberEnrollment.ei1.PlanOptions.Model.js",
+					"Modules/PlanOptions/JavaScript/MemberEnrollment.ei1.PlanOptions.View.js",
+					"Modules/PlanOptions/JavaScript/MemberEnrollment.ei1.PlanOptions.Main.js",
+					"Modules/ReviewPlan/JavaScript/MemberEnrollment.ei1.ReviewPlan.View.js",
+					"Modules/ReviewPlan/JavaScript/MemberEnrollment.ei1.ReviewPlan.Model.js",
+					"Modules/ReviewPlan/JavaScript/MemberEnrollment.ei1.ReviewPlan.Main.js",
+					"Modules/ReviewPlan/JavaScript/MemberEnrollment.ei1.ItemDetails.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.CheckoutSignature.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.SaveSignature.Model.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Dependents.List.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Dependents.List.Model.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Main.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.Main.Model.js",
+					"Modules/MemberEnrolled/Javascript/MemberEnrollment.ei1.MemberEnrolled.Main.js",
+					"Modules/MemberEnrolled/Javascript/MemberEnrollment.ei1.MemberEnrolled.View.js",
+					"Modules/Main/JavaScript/MemberEnrollment.ei1.LoginPage.Model.js"
+				]
+			}
+		}
+	},
+	"suitescript2": {
+		"files": [
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.AddDependent.Model.js",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.AddDependent.Service.ss",
+			"Modules/PlanOptions/SuiteScript2/MemberEnrollment.ei1.PlanOptions.Model.js",
+			"Modules/PlanOptions/SuiteScript2/MemberEnrollment.ei1.PlanOptions.Service.ss",
+			"Modules/ReviewPlan/SuiteScript2/MemberEnrollment.ei1.ReviewPlan.Model.js",
+			"Modules/ReviewPlan/SuiteScript2/MemberEnrollment.ei1.ReviewPlan.Service.ss",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.Dependents.List.Model.js",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.Dependents.List.Service.ss",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.Main.Model.js",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.Main.Service.ss",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.SaveSignature.Model.js",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.SaveSignature.Service.ss",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.LoginPage.Model.js",
+			"Modules/Main/SuiteScript2/MemberEnrollment.ei1.LoginPage.Service.ss"
+		]
+	},
+	"path": "SuiteScripts/Deploy_Extensions/ei1/IndividualEnrollment@1.0.0",
+	"activation_id": "3",
+	"extension_id": "801"
+}
